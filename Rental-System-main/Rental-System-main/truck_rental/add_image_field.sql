@@ -1,0 +1,2 @@
+ALTER TABLE assets ADD image_path VARCHAR2(255);
+EXIT;
